@@ -1,6 +1,10 @@
 # Version log
 
-* **Ver 0.2.0** - 8 November 2026
+
+* **Ver 0.2.2** - 19 December 2026
+	- library import issue fixed
+
+* Ver 0.2.* - 8 November 2026
 	- lovis4u data copying to user's folder adjusted
 	- Minor adjustment of default configuration parameters
 

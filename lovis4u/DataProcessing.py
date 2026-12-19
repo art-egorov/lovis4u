@@ -15,13 +15,9 @@ import shutil
 import sys
 import os
 
-import Bio.Align.AlignInfo
 import Bio.Data.CodonTable
 import Bio.SeqUtils
 import Bio.SeqRecord
-import Bio.GenBank
-import Bio.AlignIO
-import Bio.Align
 import Bio.SeqIO
 import Bio.Seq
 
